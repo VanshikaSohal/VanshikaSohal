@@ -58,11 +58,9 @@
 <a id="projects"></a>
 ## 🚀 Featured Projects
 
-> 👇 Click a project to expand it.
+### 🔬 Multi-Object Tracking on MOT17
 
-<details>
-<summary><b>🔬 Multi-Object Tracking on MOT17</b> — 3 trackers benchmarked</summary>
-<br>
+**3 trackers benchmarked**
 
 Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelines, all using YOLOv8n detections, on 7 MOT17 training sequences with TrackEval.
 
@@ -78,11 +76,11 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 [**Code →**](https://github.com/VanshikaSohal/VIDEOTRACKING) • [**Live Demo →**](https://vanshikasohal.github.io/VIDEOTRACKING/)
 
-</details>
+---
 
-<details>
-<summary><b>🩺 DermaAI</b> — uncertainty-aware skin lesion classifier 🚧 In progress</summary>
-<br>
+### 🩺 DermaAI
+
+**uncertainty-aware skin lesion classifier 🚧 In progress**
 
 `PyTorch` `DenseNet121` `MC Dropout` `Grad-CAM` `LIME` `FastAPI` `React` `Supabase`
 
@@ -95,13 +93,13 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 [**Code →**](https://github.com/riya-core/project-revival)
 
-</details>
+---
 
-<details>
-<summary><b>📈 Smart Portfolio Decision Support</b> — ML forecasting + portfolio optimization</summary>
-<br>
+### 📈 Smart Portfolio Decision Support
 
-- XGBoost, LightGBM, LSTM and GRU forecasts on 25 S&P 500 stocks (2015–2024), combined with a Bayesian-bootstrap ensemble
+**ML forecasting + portfolio optimization**
+
+- XGBoost, LightGBM, LSTM and GRU forecasts on 25 S&P 500 stocks (2015-2024), combined with a Bayesian-bootstrap ensemble
 - SLSQP and PSO optimization, backtested with 10 bps transaction costs
 
 | Strategy (net of costs) | Sharpe |
@@ -114,11 +112,11 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 [**Code →**](https://github.com/VanshikaSohal/Smart-Portfolio-Decision-Support)
 
-</details>
+---
 
-<details>
-<summary><b>🎓 CampusPulse</b> — student-faculty management desktop app</summary>
-<br>
+### 🎓 CampusPulse
+
+**student-faculty management desktop app**
 
 `Java 17` `JavaFX 21` `Oracle XE` `JDBC` `Maven`
 
@@ -128,11 +126,11 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 [**Code →**](https://github.com/VanshikaSohal/CampusPulse)
 
-</details>
+---
 
-<details>
-<summary><b>💰 EMI & Loan Eligibility Prediction</b> — full-stack ML web app</summary>
-<br>
+### 💰 EMI & Loan Eligibility Prediction
+
+**full-stack ML web app**
 
 `React` `Flask` `scikit-learn` `Render`
 
@@ -141,16 +139,13 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 [**Code →**](https://github.com/VanshikaSohal/EMI-AND-LOAN-PREDICTION) • [**Live Demo →**](https://emi-and-loan-prediction-4qva.onrender.com/) *(first load may take ~50s)*
 
-</details>
+---
 
-<details>
-<summary><b>➕ More projects</b> — Malaria detection & HealthSetu</summary>
-<br>
+### 🛡️ HealthSetu (SIH 2025)
 
-- 🩸 [**Malaria Cell Classification**](https://github.com/VanshikaSohal/Predictor-for-Malaria-Cells): CNN on 27,558 NIH cell images with MC Dropout, Grad-CAM, LIME, SHAP, FastAPI, Gradio and TensorFlow Lite
-- 🛡️ [**HealthSetu (SIH 2025)**](https://github.com/VanshikaSohal/Ayush-fhir-terminology-portal): contributed to a portal connecting Indian traditional medicine terminology with ICD-11 and FHIR workflows
+Contributed to a portal connecting Indian traditional medicine terminology with ICD-11 and FHIR workflows.
 
-</details>
+[**Code →**](https://github.com/VanshikaSohal/Ayush-fhir-terminology-portal)
 
 ---
 
@@ -178,6 +173,6 @@ Compared Kalman Filter, DiffMOT (diffusion-based) and BoTSORT + FastReID pipelin
 
 ---
 
-*“Great things are done by a series of small things brought together.”* — Vincent van Gogh
+*“Great things are done by a series of small things brought together.”* - Vincent van Gogh
 
 </div>
